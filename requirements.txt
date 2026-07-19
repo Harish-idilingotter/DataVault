@@ -1,0 +1,7 @@
+supabase==2.31.0
+faker==40.31.0
+pandas==2.3.3
+python-dotenv==1.2.2
+matplotlib==3.11.1
+jupyter==1.1.1
+pytest==8.4.2

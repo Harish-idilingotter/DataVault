@@ -1,0 +1,1001 @@
+id,employee_id,customer_name,product,amount,region,sale_date
+1,180,"Richardson, Edwards and Ramirez",Cloud Storage Plus,2136.84,North,2025-10-07
+2,86,Johnson and Sons,Insight Dashboards,6681.32,East,2025-06-18
+3,217,Holmes-Mcintyre,Support Plus,4654.81,South,2024-10-31
+4,63,Green LLC,API Gateway,1323.46,East,2025-04-20
+5,232,"Griffin, Davies and Mitchell",SecureAuth Pro,6626.44,South,2025-09-25
+6,153,Gonzalez-Taylor,SecureAuth Pro,8313.61,South,2026-03-17
+7,87,Hayes Ltd,Cloud Storage Plus,3452.49,North,2025-01-01
+8,53,Osborn-Cochran,SecureAuth Pro,6578.99,East,2025-05-26
+9,477,Contreras-Mckinney,API Gateway,4646.89,South,2024-08-22
+10,385,"Daniels, Vance and York",Analytics Suite,3996.47,North,2026-03-09
+11,269,"Mckinney, Graves and Thompson",DataPipe Connector,3117.0,East,2026-02-04
+12,57,Hicks-Martinez,Insight Dashboards,14700.66,South,2025-10-02
+13,232,Conner and Sons,Cloud Storage Plus,4993.24,South,2026-03-13
+14,273,Johnson-Spencer,Analytics Suite,4339.78,North,2026-01-25
+15,375,Mcdonald-Bird,Analytics Suite,5609.88,West,2025-12-16
+16,232,Salazar Inc,Support Plus,12945.9,South,2024-09-30
+17,437,Parker Ltd,Cloud Storage Plus,15667.13,North,2025-09-18
+18,161,"Mendoza, Jenkins and Ortiz",API Gateway,1092.52,South,2025-03-31
+19,354,"Jones, Compton and Day",SecureAuth Pro,951.83,East,2025-07-31
+20,441,Owens-Holmes,Cloud Storage Plus,3067.91,East,2025-11-14
+21,225,Humphrey PLC,Managed Backups,2695.53,West,2026-05-29
+22,259,"Matthews, Saunders and Anderson",DataPipe Connector,1251.36,South,2024-12-05
+23,233,"Bartlett, Brown and Martinez",Support Plus,2962.74,North,2025-02-24
+24,177,Torres and Sons,DataPipe Connector,935.35,East,2025-04-07
+25,442,Donovan-Perez,Insight Dashboards,1014.92,North,2024-11-15
+26,290,"Jacobson, Singleton and King",Managed Backups,8489.52,East,2025-10-22
+27,53,"Huber, Hill and Weber",Managed Backups,3520.49,West,2025-09-27
+28,86,"Ferguson, Shaw and Jackson",SecureAuth Pro,5595.65,North,2024-10-19
+29,290,"Moore, Hopkins and Le",SecureAuth Pro,1227.32,South,2025-08-06
+30,32,"Morgan, Bradshaw and Williams",Analytics Suite,3998.37,South,2026-06-08
+31,437,Miller Ltd,SecureAuth Pro,19325.45,South,2025-02-03
+32,337,"Baker, Clark and Armstrong",Insight Dashboards,1390.28,East,2026-02-03
+33,232,"Fowler, Jimenez and Burton",Support Plus,3058.24,North,2025-03-05
+34,233,May-Turner,Analytics Suite,1491.69,West,2025-05-19
+35,175,Ballard Ltd,Analytics Suite,927.13,West,2024-12-04
+36,301,Evans-Jones,SecureAuth Pro,649.58,South,2024-10-23
+37,161,Moore Group,Managed Backups,2045.4,West,2024-08-11
+38,445,Marshall-Peterson,Managed Backups,1416.79,East,2024-09-09
+39,273,Edwards Ltd,API Gateway,12707.43,East,2025-01-20
+40,208,Gross-Valencia,Insight Dashboards,3766.07,South,2025-11-09
+41,449,Anderson-Wood,API Gateway,14421.04,West,2024-08-12
+42,301,"Rodriguez, Allen and Martinez",Managed Backups,5988.03,East,2026-03-17
+43,276,Wright-Davis,Support Plus,1799.69,East,2026-04-30
+44,193,Dougherty-Lin,Insight Dashboards,5114.49,South,2025-01-14
+45,39,Wright-Grimes,Cloud Storage Plus,7315.04,West,2025-11-23
+46,93,Li PLC,Analytics Suite,1716.74,South,2024-08-21
+47,445,"Edwards, Hines and Jimenez",DataPipe Connector,255.14,East,2025-03-19
+48,175,"Owens, Koch and Jimenez",Analytics Suite,1253.39,South,2026-04-19
+49,337,Landry PLC,Support Plus,1252.06,South,2026-06-12
+50,460,Levy-Lewis,Support Plus,3452.24,East,2026-03-04
+51,437,Williams-Campbell,Insight Dashboards,1646.01,South,2026-02-03
+52,150,"Khan, Pena and Ruiz",SecureAuth Pro,847.65,West,2025-09-20
+53,354,"Smith, Rodriguez and Anderson",Cloud Storage Plus,9483.31,South,2026-04-22
+54,2,Luna-Gallagher,Insight Dashboards,14492.42,West,2025-11-07
+55,232,Williams-Williams,Analytics Suite,472.21,East,2025-08-16
+56,86,"Lee, Tran and Jones",Support Plus,7031.4,East,2026-05-17
+57,233,"Cole, Pierce and Bryan",Cloud Storage Plus,464.26,East,2024-07-29
+58,445,"Becker, Wilson and Hester",SecureAuth Pro,2226.89,West,2026-03-05
+59,442,Brooks-Hatfield,DataPipe Connector,8760.04,South,2025-05-20
+60,479,"Mcmillan, Fischer and Gonzalez",Support Plus,6408.91,East,2026-04-27
+61,460,"Morales, Williams and Williams",DataPipe Connector,566.41,South,2026-05-17
+62,449,"Cook, Wells and Bryant",Cloud Storage Plus,2181.83,West,2024-11-29
+63,375,"Barry, Taylor and Velazquez",Support Plus,7854.96,North,2025-02-09
+64,8,Martin-Ewing,Managed Backups,4057.19,East,2025-09-07
+65,53,"Kirby, Wheeler and Romero",Analytics Suite,25227.65,West,2024-12-04
+66,44,"Patel, Erickson and Evans",Support Plus,2241.99,North,2026-05-19
+67,375,Richardson Ltd,API Gateway,1909.47,West,2026-03-03
+68,301,Whitney PLC,Cloud Storage Plus,1027.45,South,2025-06-28
+69,497,Robles-Swanson,Managed Backups,4464.14,South,2026-01-18
+70,8,"Soto, Carlson and Baker",Insight Dashboards,4928.97,West,2026-07-16
+71,301,"Patton, Parsons and Lane",DataPipe Connector,5729.4,South,2025-01-21
+72,82,"Williams, Castillo and Warren",Analytics Suite,2751.91,West,2026-01-07
+73,177,"Harvey, Randall and Hernandez",DataPipe Connector,50000.0,North,2026-07-03
+74,180,"Allen, Armstrong and Graves",Analytics Suite,5246.77,West,2026-05-31
+75,93,Smith LLC,Insight Dashboards,2374.37,South,2026-05-23
+76,269,Hernandez-Vaughn,DataPipe Connector,22421.72,East,2025-08-27
+77,41,Shaw-Carr,SecureAuth Pro,3172.15,West,2025-10-11
+78,301,Salas-Fitzgerald,API Gateway,3296.2,West,2025-08-01
+79,497,Thornton PLC,Support Plus,2380.82,South,2026-01-12
+80,106,Hoffman Ltd,Support Plus,7023.73,North,2024-07-25
+81,479,Fox-Edwards,SecureAuth Pro,50000.0,West,2024-12-26
+82,57,Stevens PLC,Support Plus,1713.47,East,2024-09-25
+83,32,Payne-Lowe,Cloud Storage Plus,1442.52,South,2024-08-29
+84,167,"Becker, Lara and Baker",Support Plus,10585.65,South,2024-08-31
+85,167,Lee-Wright,DataPipe Connector,7709.73,North,2026-07-04
+86,161,"Evans, David and Hendrix",Managed Backups,16713.58,South,2025-11-13
+87,441,Bush-Vaughn,API Gateway,4438.14,East,2025-06-25
+88,441,Stewart-Bailey,Cloud Storage Plus,1287.4,West,2025-02-25
+89,293,"Hill, Martinez and Rhodes",API Gateway,5769.11,West,2025-12-23
+90,225,Huang-Foster,SecureAuth Pro,3714.01,South,2025-05-18
+91,455,Blevins-Ballard,API Gateway,1861.92,East,2025-11-10
+92,449,Williams-Moses,Support Plus,7211.98,South,2024-09-30
+93,449,Reed Group,SecureAuth Pro,5521.55,North,2026-02-26
+94,39,"Scott, Mendoza and Harris",Analytics Suite,3847.76,West,2026-05-04
+95,107,"Nelson, Hoffman and Nelson",Analytics Suite,553.36,South,2026-05-11
+96,445,Gilbert PLC,Support Plus,3028.1,North,2024-10-25
+97,81,Sanchez Ltd,Cloud Storage Plus,13909.01,South,2026-01-17
+98,288,"Perez, Hall and Garcia",Insight Dashboards,926.36,West,2025-11-03
+99,173,Love-Garcia,Insight Dashboards,2716.38,North,2024-08-05
+100,63,Smith PLC,Managed Backups,19152.34,West,2026-06-17
+101,7,Russell Group,SecureAuth Pro,1993.93,North,2024-10-05
+102,78,Santos-Avila,Analytics Suite,2979.68,South,2025-08-14
+103,53,Morris-Brewer,Insight Dashboards,10589.39,North,2026-06-02
+104,319,Pearson and Sons,API Gateway,1353.29,West,2024-12-16
+105,57,"Rodgers, Jefferson and Johnson",API Gateway,4963.47,North,2024-08-13
+106,273,Butler and Sons,Managed Backups,1213.37,East,2026-05-03
+107,449,Osborn Group,DataPipe Connector,981.95,East,2025-04-14
+108,301,Lopez-Curry,Cloud Storage Plus,3448.45,East,2026-01-10
+109,193,Mcdowell-Smith,SecureAuth Pro,17717.06,West,2026-04-26
+110,259,"Morrison, Hebert and Rogers",API Gateway,8037.81,North,2025-06-16
+111,87,Hays-Daniels,Cloud Storage Plus,2003.68,South,2026-04-06
+112,364,Small-Anderson,Cloud Storage Plus,2281.81,North,2025-02-10
+113,269,"Mcdonald, Lee and Rodriguez",Managed Backups,614.43,North,2024-11-15
+114,180,Simon Ltd,SecureAuth Pro,1663.55,West,2026-04-24
+115,455,Higgins-Smith,SecureAuth Pro,1372.6,North,2025-10-18
+116,445,Gibbs-Bradley,Cloud Storage Plus,1354.9,East,2025-09-16
+117,455,Thompson Ltd,DataPipe Connector,1693.61,West,2024-10-17
+118,272,Wilcox-Robertson,Managed Backups,1130.41,East,2025-06-09
+119,93,Morales Inc,Insight Dashboards,2489.64,East,2024-09-21
+120,259,Holden Group,SecureAuth Pro,5329.9,West,2025-03-16
+121,449,Boyle-Smith,DataPipe Connector,9273.03,East,2024-08-07
+122,290,Young-Molina,Cloud Storage Plus,935.69,South,2025-06-12
+123,15,Turner-Sharp,Support Plus,4222.63,South,2024-08-20
+124,44,Green LLC,Managed Backups,2568.34,West,2024-08-09
+125,107,"Young, Contreras and Marshall",Managed Backups,1226.75,West,2025-11-03
+126,375,Sullivan PLC,Analytics Suite,2808.9,East,2025-02-16
+127,57,"Carrillo, Vaughn and Fowler",Cloud Storage Plus,18823.36,South,2024-11-18
+128,32,Richardson-Walker,Managed Backups,4533.2,East,2024-09-25
+129,78,Mendoza Group,Insight Dashboards,12122.13,South,2026-07-09
+130,173,"Zhang, Brooks and Miles",Support Plus,3096.61,East,2024-12-02
+131,460,Todd-Pham,SecureAuth Pro,1312.43,East,2024-11-24
+132,437,Gill Ltd,DataPipe Connector,5463.65,West,2025-08-02
+133,432,"Marks, Miller and Griffin",API Gateway,2234.12,North,2024-08-05
+134,8,"Cox, Stark and Rodriguez",API Gateway,490.19,North,2026-03-24
+135,477,"Leach, Harris and Herrera",SecureAuth Pro,4288.34,South,2025-11-12
+136,175,Murphy PLC,Managed Backups,1798.21,South,2025-04-02
+137,15,Wilson-Harris,DataPipe Connector,620.2,West,2025-06-09
+138,167,"Burns, Nolan and Griffin",DataPipe Connector,3861.51,East,2024-07-28
+139,81,Chavez PLC,SecureAuth Pro,28656.65,East,2026-05-16
+140,449,Bryant-Brown,API Gateway,1719.29,West,2025-10-24
+141,288,Chambers-Parker,Support Plus,4733.22,South,2025-07-28
+142,57,Foster Inc,SecureAuth Pro,18594.68,East,2025-09-18
+143,293,"Robinson, Jones and Henderson",SecureAuth Pro,1160.05,West,2026-01-13
+144,381,"Brown, Mcknight and Michael",SecureAuth Pro,2533.37,West,2025-06-22
+145,137,Andersen Group,SecureAuth Pro,6363.02,West,2024-09-27
+146,39,Mitchell and Sons,API Gateway,1909.05,North,2025-04-14
+147,460,Cannon Ltd,Support Plus,2884.75,West,2025-06-21
+148,449,"Stuart, Brooks and Vance",SecureAuth Pro,5126.67,North,2025-04-21
+149,225,Kane-Knox,Analytics Suite,5164.89,East,2025-12-06
+150,455,Miller-Brandt,Cloud Storage Plus,1535.17,North,2025-04-07
+151,32,"Anderson, Dalton and Wilson",Support Plus,1246.98,South,2025-07-09
+152,26,"Long, Anderson and Irwin",Support Plus,29063.49,East,2025-09-18
+153,86,Avila LLC,DataPipe Connector,722.41,South,2025-04-26
+154,381,Nunez-Stephens,SecureAuth Pro,10867.12,South,2025-07-25
+155,208,"Gray, Hall and Murray",SecureAuth Pro,10084.91,East,2025-01-20
+156,193,Hill Ltd,Cloud Storage Plus,9525.13,South,2024-12-10
+157,180,Johnson Ltd,SecureAuth Pro,6131.48,East,2026-03-06
+158,337,Mendez-Mayer,Support Plus,31650.34,South,2024-08-26
+159,301,Allen Inc,Support Plus,3574.69,North,2025-05-21
+160,354,Wheeler Group,Insight Dashboards,20177.93,East,2026-04-15
+161,2,"Powers, Brennan and Sanchez",Cloud Storage Plus,2561.09,West,2024-12-01
+162,497,Morales and Sons,Managed Backups,6400.75,South,2026-05-16
+163,273,"Robinson, Shields and Brown",SecureAuth Pro,2941.31,West,2025-10-02
+164,86,"Holder, Young and Hendricks",SecureAuth Pro,11221.43,West,2026-07-03
+165,63,"Flores, Harper and Chambers",API Gateway,198.99,East,2025-10-12
+166,233,Young-Walter,DataPipe Connector,3902.66,West,2024-10-17
+167,167,"Boyd, Gutierrez and Hill",Support Plus,7333.64,North,2026-07-18
+168,401,"Fry, Hobbs and Buck",Analytics Suite,1320.41,North,2024-08-22
+169,87,"Shelton, Peters and Williams",Support Plus,18670.72,North,2025-05-13
+170,81,David-Powers,API Gateway,1788.96,East,2026-04-06
+171,106,"Flores, Butler and Hernandez",Cloud Storage Plus,6357.99,North,2026-03-05
+172,167,White-Medina,SecureAuth Pro,3738.4,West,2025-07-25
+173,63,Atkinson LLC,Cloud Storage Plus,4260.37,South,2025-12-09
+174,276,"Thomas, Ford and Brown",Managed Backups,8562.86,East,2025-06-21
+175,57,Faulkner-Grant,DataPipe Connector,5789.73,East,2024-09-27
+176,232,Price LLC,DataPipe Connector,13991.17,South,2024-09-13
+177,177,Rivera Inc,Support Plus,5451.03,West,2026-05-25
+178,53,Boone-Davis,Analytics Suite,790.3,East,2024-11-18
+179,137,"Calderon, Williams and Bennett",Support Plus,12507.73,North,2025-07-10
+180,375,"Morrison, Russo and Lopez",Managed Backups,3073.38,West,2025-02-21
+181,107,"Ramsey, Hansen and Mendoza",Insight Dashboards,635.39,North,2024-10-27
+182,107,Turner-Stout,API Gateway,1529.49,West,2025-12-23
+183,44,Giles Ltd,Insight Dashboards,5576.23,West,2024-09-22
+184,180,Burgess Group,Cloud Storage Plus,38929.15,West,2026-05-21
+185,233,Dominguez Ltd,SecureAuth Pro,545.01,North,2026-05-24
+186,110,Sanders and Sons,API Gateway,1728.96,South,2025-10-27
+187,272,"Morris, Campbell and Owens",Managed Backups,4689.58,East,2026-06-19
+188,53,"Howard, Green and Hunt",Support Plus,3151.15,West,2024-12-06
+189,110,Owens-Lang,API Gateway,3039.91,South,2024-12-16
+190,82,"Harrison, Franco and Rocha",DataPipe Connector,1866.28,North,2024-12-09
+191,107,Edwards-Williams,SecureAuth Pro,1300.35,North,2025-06-22
+192,375,Figueroa Inc,DataPipe Connector,8551.87,East,2024-09-16
+193,293,Tran-Silva,Cloud Storage Plus,505.08,North,2024-12-11
+194,233,"Butler, Hernandez and Rivera",API Gateway,748.06,North,2025-10-03
+195,225,Hudson-Sanchez,Insight Dashboards,3267.6,South,2025-12-26
+196,153,"Pena, Cohen and Scott",DataPipe Connector,2561.73,South,2025-03-01
+197,276,Levy-May,Analytics Suite,709.54,East,2025-11-23
+198,161,Murray-Oconnor,DataPipe Connector,26765.72,West,2026-04-04
+199,208,Jackson-Cortez,Cloud Storage Plus,2937.91,North,2026-02-24
+200,437,White-Preston,Cloud Storage Plus,3338.62,North,2025-07-03
+201,53,"Bernard, Warren and Combs",Analytics Suite,3058.46,West,2025-06-11
+202,191,Landry Ltd,API Gateway,4107.54,West,2025-09-24
+203,432,Duran Group,Insight Dashboards,10950.8,South,2025-08-28
+204,81,Kirby and Sons,SecureAuth Pro,1193.75,North,2024-11-28
+205,86,Mann Inc,API Gateway,1014.0,South,2025-05-29
+206,63,Wagner LLC,SecureAuth Pro,2556.24,East,2026-03-19
+207,167,Williamson Ltd,API Gateway,18905.25,South,2026-06-08
+208,337,"Durham, Hopkins and Smith",Analytics Suite,1172.82,East,2025-07-20
+209,180,"Arnold, Smith and Moreno",Cloud Storage Plus,772.3,West,2025-04-12
+210,354,Nichols-Mitchell,API Gateway,5540.06,North,2025-12-29
+211,8,"Li, Craig and Drake",Cloud Storage Plus,3606.69,South,2026-05-04
+212,63,Rodriguez Inc,API Gateway,10307.48,North,2026-03-10
+213,385,"Hernandez, Lee and Fox",Managed Backups,695.41,West,2026-01-28
+214,208,Adams-Sanders,Insight Dashboards,1458.58,West,2026-01-09
+215,455,Chung-Stevens,Managed Backups,3909.16,West,2025-09-20
+216,375,Branch and Sons,DataPipe Connector,1047.62,South,2026-03-01
+217,301,Sutton-Abbott,API Gateway,9263.67,West,2026-06-30
+218,460,"Frey, Santos and Johnson",API Gateway,3457.16,West,2024-12-17
+219,41,Gray-Tran,Support Plus,3539.13,East,2025-10-05
+220,173,Walsh Ltd,Managed Backups,4302.24,East,2026-05-23
+221,288,Miller Group,Analytics Suite,1431.97,East,2025-08-28
+222,150,"Mueller, Knight and Hodge",Support Plus,17316.58,East,2024-12-20
+223,479,Jacobson Inc,Support Plus,440.78,North,2026-06-29
+224,273,Lewis Ltd,SecureAuth Pro,1410.79,East,2026-03-08
+225,479,"Alvarez, Williams and Jones",API Gateway,4487.78,North,2026-03-28
+226,269,Lam-Elliott,SecureAuth Pro,2442.46,South,2025-09-13
+227,449,White LLC,API Gateway,6050.15,South,2024-10-03
+228,288,Ali PLC,DataPipe Connector,6710.56,South,2024-10-29
+229,87,Goodwin Ltd,SecureAuth Pro,1360.59,North,2025-09-21
+230,173,Hickman-Evans,Cloud Storage Plus,27570.49,West,2024-10-31
+231,7,"Allen, Davenport and Price",Insight Dashboards,24473.7,South,2025-04-18
+232,81,"Rivera, Campos and Taylor",Analytics Suite,1880.1,North,2025-10-30
+233,364,"Ramsey, Mason and Mccann",Support Plus,1434.06,West,2026-01-30
+234,173,Davis and Sons,SecureAuth Pro,1981.14,West,2025-03-16
+235,53,Peterson PLC,API Gateway,1778.57,South,2026-04-03
+236,63,"Sanders, Ayala and Johnson",API Gateway,6588.78,West,2026-05-04
+237,110,Bowers-Hayes,Managed Backups,5524.4,South,2024-09-18
+238,364,Kelly Group,Insight Dashboards,948.63,East,2026-01-06
+239,449,Lopez-Willis,SecureAuth Pro,2029.53,North,2025-06-12
+240,445,Miller-Montgomery,DataPipe Connector,1964.3,North,2025-09-21
+241,233,Marquez Inc,Managed Backups,2020.24,West,2026-03-23
+242,319,Moore-Dawson,SecureAuth Pro,2820.92,East,2026-04-17
+243,32,"Moore, Price and Ward",Insight Dashboards,8507.67,West,2025-04-19
+244,41,Smith LLC,SecureAuth Pro,2758.74,North,2025-10-17
+245,364,Ward-Nelson,DataPipe Connector,1009.2,North,2025-01-11
+246,177,Miller Group,Support Plus,2207.19,East,2025-03-20
+247,106,Hawkins-Hunt,Cloud Storage Plus,6237.9,West,2025-02-05
+248,385,Johnson LLC,DataPipe Connector,980.3,South,2024-08-19
+249,63,"Davis, George and Nguyen",Managed Backups,6453.32,West,2026-05-12
+250,437,Smith-Gutierrez,Analytics Suite,5557.15,West,2025-02-02
+251,78,Hardy PLC,Cloud Storage Plus,1364.15,North,2024-12-16
+252,442,Armstrong and Sons,Analytics Suite,923.23,South,2024-12-11
+253,354,"James, Taylor and Turner",Analytics Suite,1900.71,West,2024-11-03
+254,39,Thomas-Jackson,Support Plus,8100.9,East,2025-11-18
+255,449,Fisher-Washington,Cloud Storage Plus,6510.97,South,2025-10-05
+256,375,Ward and Sons,Cloud Storage Plus,1702.2,South,2025-10-17
+257,449,"Weber, Wheeler and Gonzalez",API Gateway,939.16,North,2025-05-29
+258,460,Taylor Inc,Managed Backups,3075.27,South,2025-09-04
+259,15,Cook-Oliver,SecureAuth Pro,8197.66,South,2024-12-14
+260,180,Alexander-Jordan,Analytics Suite,6669.31,West,2026-05-21
+261,208,"Mccann, Taylor and Flores",API Gateway,892.98,West,2025-12-28
+262,15,"Harris, Edwards and Oconnell",DataPipe Connector,3053.74,East,2026-03-15
+263,276,Carter-Neal,API Gateway,2879.21,South,2025-03-21
+264,63,Faulkner-Casey,Insight Dashboards,6511.74,North,2024-08-13
+265,167,Bennett-Velasquez,DataPipe Connector,2362.63,South,2024-12-11
+266,466,Diaz-Frederick,Analytics Suite,4523.62,North,2025-05-26
+267,7,Vargas PLC,DataPipe Connector,2832.14,East,2026-01-23
+268,208,Maldonado PLC,Managed Backups,50000.0,West,2024-07-20
+269,441,Benton Group,Insight Dashboards,9089.6,West,2025-12-08
+270,293,"Clark, Salinas and Guerra",Insight Dashboards,3449.6,East,2024-09-09
+271,208,Fuentes Group,API Gateway,5488.64,East,2025-08-09
+272,232,"Porter, Schultz and Allen",DataPipe Connector,721.76,South,2024-09-20
+273,354,"Moore, Henderson and Bennett",API Gateway,3099.67,South,2026-05-22
+274,191,Ewing-Mendoza,Managed Backups,8969.81,West,2025-09-20
+275,150,Ferguson-Mclean,API Gateway,2443.81,South,2024-07-24
+276,288,"Barnes, Johnson and Schmitt",Insight Dashboards,7213.66,South,2025-03-19
+277,191,"Woodard, Herrera and Little",SecureAuth Pro,1625.9,East,2026-03-10
+278,233,Rodriguez and Sons,Managed Backups,4190.8,East,2025-12-03
+279,86,"Ortega, Jackson and Salazar",Support Plus,1752.56,North,2025-04-01
+280,53,"Terrell, Byrd and Ross",Support Plus,13486.08,South,2024-10-22
+281,479,Sheppard-Jordan,Insight Dashboards,2999.44,West,2025-06-24
+282,437,Garcia and Sons,SecureAuth Pro,1369.33,East,2025-05-26
+283,449,"Burgess, Grant and Watts",API Gateway,6364.54,South,2026-04-28
+284,208,Griffin Group,DataPipe Connector,2122.17,South,2025-04-13
+285,87,Barton-Chapman,Managed Backups,3482.46,West,2026-04-20
+286,293,"Hernandez, Cuevas and Webb",Analytics Suite,2421.1,East,2025-12-27
+287,2,Perry-Nixon,DataPipe Connector,7627.96,South,2026-07-01
+288,81,Guerra Ltd,Managed Backups,4946.14,East,2026-03-09
+289,479,Bailey LLC,API Gateway,1829.58,West,2025-02-02
+290,150,Mueller-Boyd,SecureAuth Pro,193.29,West,2025-07-17
+291,290,Alvarez-Kim,Analytics Suite,569.25,West,2026-03-15
+292,39,"Chavez, Jones and Williams",Analytics Suite,7101.04,North,2025-01-18
+293,82,"Wilson, Sweeney and Wong",Managed Backups,3900.09,West,2024-08-12
+294,107,"Marsh, Spears and Yang",DataPipe Connector,1893.6,North,2025-03-21
+295,477,"Thompson, Moore and Castro",Insight Dashboards,1087.42,South,2024-09-09
+296,86,Hall-Sullivan,Insight Dashboards,754.73,North,2025-02-11
+297,153,Lopez Ltd,Insight Dashboards,7884.31,South,2024-11-03
+298,32,Foster-Mclaughlin,Support Plus,1972.49,South,2026-02-05
+299,2,Cole Group,Analytics Suite,5550.79,North,2025-11-21
+300,466,Smith-Lewis,Cloud Storage Plus,4191.39,North,2026-04-18
+301,225,Goodwin-Stokes,Insight Dashboards,21003.36,West,2025-04-08
+302,82,Ray PLC,Cloud Storage Plus,1419.56,North,2025-05-09
+303,193,Diaz and Sons,Cloud Storage Plus,4342.25,East,2025-04-27
+304,354,Wilson-Lambert,Support Plus,5774.77,East,2025-06-04
+305,375,Rose-Fowler,SecureAuth Pro,19095.58,North,2025-03-17
+306,141,"Price, Long and Wilson",Managed Backups,2782.34,East,2025-04-27
+307,445,Bruce-Williamson,Support Plus,11969.74,North,2026-03-08
+308,191,"Mccarthy, Evans and Mendez",API Gateway,9787.21,North,2026-05-16
+309,173,Powers LLC,API Gateway,8863.02,North,2024-12-06
+310,276,Allen Inc,Managed Backups,1955.8,South,2025-03-13
+311,39,Brooks and Sons,Analytics Suite,11124.55,South,2024-10-30
+312,110,"Price, Carlson and Andrews",Cloud Storage Plus,3035.09,West,2025-02-27
+313,39,Lopez-Reid,DataPipe Connector,1882.06,West,2025-10-08
+314,401,"Ellison, Arias and Thompson",Support Plus,2399.69,North,2025-04-05
+315,455,Burns and Sons,Analytics Suite,9012.38,North,2026-03-20
+316,2,Edwards Group,Cloud Storage Plus,2510.39,East,2025-01-03
+317,437,"Brown, Howard and Smith",API Gateway,13754.48,East,2024-09-17
+318,442,Lee Group,API Gateway,7217.22,West,2024-10-23
+319,225,"Wagner, Simpson and Cohen",API Gateway,1444.11,North,2024-10-09
+320,81,Mckinney-Wallace,Insight Dashboards,337.49,South,2025-05-26
+321,273,Miller Inc,Cloud Storage Plus,2125.14,West,2026-01-05
+322,437,Carter LLC,SecureAuth Pro,4174.78,West,2025-04-14
+323,445,Medina and Sons,SecureAuth Pro,3501.65,South,2024-11-27
+324,269,Cunningham-Barton,Managed Backups,4692.22,West,2025-06-18
+325,225,Dunn-Wilson,Support Plus,5539.41,South,2025-08-02
+326,232,Adams PLC,API Gateway,625.38,South,2025-02-10
+327,276,Weaver-Sherman,SecureAuth Pro,761.03,South,2025-09-25
+328,82,"Alexander, Robinson and Coleman",API Gateway,3046.81,West,2025-08-23
+329,375,"Greer, Potter and Evans",Insight Dashboards,35526.38,West,2024-07-22
+330,301,Cole LLC,SecureAuth Pro,9028.93,North,2026-06-24
+331,217,Gonzales Inc,Insight Dashboards,4294.33,South,2026-02-05
+332,161,Clark Ltd,Analytics Suite,19569.67,East,2025-09-20
+333,173,"Norris, Callahan and Bishop",Managed Backups,5432.92,South,2024-08-27
+334,217,Martin-Taylor,Analytics Suite,3268.96,West,2024-08-06
+335,39,Li Inc,Analytics Suite,9775.09,East,2024-12-31
+336,293,"Bell, Campbell and Ryan",DataPipe Connector,9047.79,South,2025-12-01
+337,53,Werner-Carter,SecureAuth Pro,1940.59,South,2024-08-19
+338,381,"Adams, Hodge and Duke",Insight Dashboards,4712.35,East,2026-06-08
+339,2,"Ochoa, Taylor and Brady",API Gateway,648.39,West,2025-10-31
+340,269,Sellers-Riddle,Analytics Suite,4562.45,East,2026-02-12
+341,53,"Martinez, Cline and Wright",API Gateway,2870.0,South,2025-07-18
+342,109,"Morris, Wright and Bridges",Managed Backups,15296.01,West,2025-02-17
+343,272,Burns-Ray,API Gateway,1213.36,East,2025-12-13
+344,7,Burton-Brooks,Cloud Storage Plus,4386.98,East,2024-12-22
+345,180,Schultz Inc,Analytics Suite,1123.3,East,2024-10-29
+346,319,Robertson-Ramirez,Insight Dashboards,1098.17,East,2026-03-25
+347,466,Gibson-Freeman,Support Plus,551.31,West,2025-07-01
+348,110,"Smith, Schroeder and Oconnor",Analytics Suite,1007.11,North,2026-04-12
+349,381,"Stanton, Reid and Terry",Cloud Storage Plus,781.16,South,2025-12-13
+350,53,Flynn Group,SecureAuth Pro,3706.66,North,2025-04-30
+351,53,Donaldson and Sons,Analytics Suite,2684.71,South,2026-04-21
+352,175,Adams-Clayton,Insight Dashboards,9340.82,West,2024-12-08
+353,259,Kelley-Anderson,Analytics Suite,1773.22,West,2025-05-02
+354,44,Kramer-Shannon,Analytics Suite,5648.38,North,2024-10-01
+355,232,Williams Ltd,Cloud Storage Plus,1824.34,East,2025-09-26
+356,15,Smith-Noble,Support Plus,6696.19,South,2025-06-10
+357,225,Alexander Inc,SecureAuth Pro,3185.87,East,2025-06-14
+358,7,Harris-Barker,SecureAuth Pro,19337.55,North,2025-07-02
+359,497,Khan LLC,Cloud Storage Plus,473.54,East,2025-06-11
+360,167,Baxter LLC,Managed Backups,435.41,South,2025-08-01
+361,150,Pena LLC,Cloud Storage Plus,1413.11,South,2025-11-03
+362,441,Watson Ltd,Cloud Storage Plus,5871.5,East,2026-05-25
+363,449,Williams Ltd,API Gateway,4416.35,East,2025-12-29
+364,217,Barber-Fischer,Cloud Storage Plus,468.13,South,2026-04-08
+365,233,Rios-Padilla,SecureAuth Pro,1687.46,East,2024-10-26
+366,385,Lewis Inc,Insight Dashboards,1302.83,East,2025-12-05
+367,233,Wheeler PLC,Support Plus,9965.38,North,2025-07-17
+368,93,"Wallace, Smith and Cooper",DataPipe Connector,724.88,East,2025-10-05
+369,8,Mcneil Group,Analytics Suite,8717.07,West,2026-05-03
+370,191,"Anderson, Jones and Reyes",Support Plus,5359.54,South,2026-06-12
+371,225,"Shaffer, Garcia and Richardson",SecureAuth Pro,2216.37,West,2024-11-23
+372,460,Taylor-Ayala,Analytics Suite,2987.28,South,2025-07-12
+373,93,May Ltd,Support Plus,3768.86,South,2025-02-08
+374,32,Jones PLC,DataPipe Connector,6526.33,West,2025-07-17
+375,32,Bishop and Sons,DataPipe Connector,1594.69,East,2025-11-22
+376,32,Bell-Lewis,API Gateway,287.6,North,2026-06-02
+377,191,"Hernandez, Jenkins and Parks",SecureAuth Pro,6187.25,West,2025-10-12
+378,53,Miller Inc,Insight Dashboards,4515.93,West,2024-09-18
+379,449,Goodwin PLC,Support Plus,1231.73,North,2025-07-31
+380,175,"Cruz, Richmond and Edwards",Cloud Storage Plus,2991.89,East,2026-01-31
+381,86,Wright Ltd,DataPipe Connector,1621.87,West,2025-07-14
+382,445,Wright PLC,Support Plus,20095.7,South,2025-03-13
+383,8,"Griffith, Mitchell and Pugh",DataPipe Connector,4635.76,North,2025-05-25
+384,466,Abbott Ltd,Analytics Suite,622.68,South,2026-03-04
+385,477,Harris-Lawson,Managed Backups,1067.31,North,2026-01-16
+386,445,Adkins LLC,SecureAuth Pro,866.41,South,2025-03-24
+387,141,"Brown, Hurst and Blevins",Insight Dashboards,12330.69,South,2024-11-30
+388,44,Cruz-Allen,DataPipe Connector,5351.29,West,2025-04-11
+389,477,"Wheeler, Rice and Levine",Managed Backups,2391.26,South,2025-12-24
+390,26,Peck-Anderson,Cloud Storage Plus,3714.68,North,2024-10-28
+391,2,"Fisher, Payne and Thompson",Managed Backups,2878.34,West,2024-11-09
+392,381,Best-Townsend,DataPipe Connector,2362.63,West,2025-01-23
+393,78,Matthews Inc,Managed Backups,6652.82,South,2024-11-23
+394,217,Lewis-Livingston,Managed Backups,493.43,East,2026-04-25
+395,477,Hunter-Fuller,Cloud Storage Plus,476.16,North,2026-07-12
+396,364,"Wang, Henderson and Morales",API Gateway,2276.02,North,2025-08-30
+397,191,"Herrera, Jensen and Ramirez",Managed Backups,544.7,East,2025-11-02
+398,445,Miller-Mccall,SecureAuth Pro,2390.07,East,2024-12-31
+399,276,Herrera Group,Managed Backups,3627.78,South,2025-09-08
+400,432,"Walters, Davenport and Becker",SecureAuth Pro,17808.61,North,2025-11-26
+401,39,Collins Group,SecureAuth Pro,1316.6,West,2025-08-07
+402,191,"Ashley, Allen and Sanchez",DataPipe Connector,10871.74,East,2026-05-15
+403,41,Wilson-Salazar,SecureAuth Pro,4483.55,West,2024-07-21
+404,477,Parker Ltd,Insight Dashboards,2614.56,South,2024-09-15
+405,26,"Yang, Wilson and Zimmerman",API Gateway,3088.09,South,2026-01-27
+406,288,"Smith, Crawford and Reed",Managed Backups,1120.02,West,2025-06-05
+407,44,"Logan, Le and Jackson",Cloud Storage Plus,4048.95,East,2024-07-29
+408,276,Brady LLC,API Gateway,7186.26,East,2024-11-30
+409,191,"Tanner, Wise and Johnson",SecureAuth Pro,2617.01,West,2026-07-15
+410,225,Nelson-Brown,API Gateway,3054.12,North,2025-02-19
+411,445,"Proctor, Burton and Crawford",DataPipe Connector,4537.54,East,2025-06-28
+412,15,"Ward, Porter and Bradley",Support Plus,12864.06,North,2025-04-04
+413,175,Moore-Ayala,API Gateway,1520.8,West,2025-12-06
+414,191,"Craig, Wilson and Yang",DataPipe Connector,15002.93,East,2026-07-10
+415,167,Williams Inc,Insight Dashboards,12256.97,South,2025-07-22
+416,177,Williams LLC,DataPipe Connector,12132.88,East,2025-12-27
+417,288,Mora-White,SecureAuth Pro,1586.1,North,2025-11-06
+418,32,Tran Ltd,Support Plus,13921.58,East,2026-07-13
+419,208,"Rios, Walker and Wright",Support Plus,4481.76,South,2024-12-08
+420,87,"Flores, Mckenzie and Duncan",Analytics Suite,1836.14,West,2024-12-06
+421,276,Shaw Inc,Managed Backups,2749.05,South,2025-02-20
+422,437,Walker PLC,API Gateway,2742.21,North,2025-02-04
+423,191,Finley Inc,SecureAuth Pro,3662.93,East,2024-10-30
+424,273,Cline-Ayala,API Gateway,1270.28,South,2024-10-30
+425,293,Murphy-Tran,API Gateway,2973.0,West,2024-08-01
+426,175,Wood LLC,Cloud Storage Plus,1879.99,East,2026-03-07
+427,153,"Mueller, Stevenson and Sanchez",SecureAuth Pro,9635.31,South,2025-06-24
+428,455,Vargas-Snyder,SecureAuth Pro,2844.67,East,2025-05-14
+429,39,Oconnor PLC,Managed Backups,5998.8,North,2024-12-21
+430,442,Hernandez Group,Cloud Storage Plus,4220.72,West,2025-11-01
+431,187,Hall LLC,API Gateway,5254.6,North,2025-07-16
+432,153,"Franco, Wiley and Tapia",SecureAuth Pro,2360.72,East,2024-08-23
+433,432,Blake Group,Cloud Storage Plus,1393.28,West,2025-03-07
+434,110,"Acosta, Garcia and Moreno",API Gateway,4288.21,West,2026-02-21
+435,57,Barnes Inc,SecureAuth Pro,5042.87,East,2026-05-07
+436,193,Dawson Inc,Managed Backups,1506.39,East,2025-09-24
+437,141,Morse PLC,Analytics Suite,3182.22,South,2026-01-29
+438,57,Haynes-Watson,DataPipe Connector,9472.44,South,2024-08-01
+439,39,"Miller, Davis and Anderson",Analytics Suite,2452.15,West,2025-03-22
+440,319,Jones-Bradley,Insight Dashboards,503.11,South,2026-04-24
+441,87,Bates-Anderson,SecureAuth Pro,1627.2,South,2024-10-16
+442,441,Green-Edwards,Insight Dashboards,7451.41,West,2025-03-19
+443,385,Haynes-Moss,Insight Dashboards,3514.74,East,2025-04-08
+444,401,Chavez-Hall,Insight Dashboards,2861.99,East,2026-04-19
+445,2,Taylor PLC,SecureAuth Pro,2493.9,East,2026-07-09
+446,449,Moore and Sons,Support Plus,1357.14,East,2024-08-14
+447,175,Owens-Russell,Analytics Suite,679.6,East,2025-09-23
+448,319,"Howard, Townsend and Hayes",Managed Backups,2581.59,South,2024-09-26
+449,477,Baker-Wilson,Insight Dashboards,1474.72,East,2025-11-16
+450,364,Aguirre LLC,DataPipe Connector,5136.5,North,2025-10-17
+451,437,"Terry, Williams and Huff",Support Plus,1384.45,East,2024-10-05
+452,8,Hernandez-Dawson,SecureAuth Pro,5866.39,North,2025-08-25
+453,401,Foster-Williams,Analytics Suite,9216.32,South,2026-03-13
+454,293,Green-Ewing,Support Plus,1290.97,North,2025-02-24
+455,41,Crane Group,Insight Dashboards,463.43,West,2026-02-20
+456,187,"Adkins, Wright and Murray",Managed Backups,744.16,North,2026-01-04
+457,180,Martinez Inc,Analytics Suite,453.74,South,2025-04-22
+458,161,Anderson Group,Support Plus,2222.98,West,2025-02-01
+459,109,Parks-Pace,Analytics Suite,4686.77,North,2025-08-23
+460,290,Aguilar LLC,Analytics Suite,924.51,South,2025-12-28
+461,86,Johnson Inc,Managed Backups,2657.99,South,2025-10-10
+462,107,Orr Group,API Gateway,7530.99,North,2024-11-16
+463,273,Davis LLC,Analytics Suite,1258.9,North,2024-08-16
+464,81,Williams Group,SecureAuth Pro,2223.96,West,2025-01-16
+465,150,Jackson PLC,Analytics Suite,22803.1,West,2025-04-26
+466,449,Underwood-Foster,Support Plus,2250.25,East,2026-06-09
+467,141,Reyes Group,API Gateway,3441.88,East,2024-12-16
+468,109,Gomez and Sons,Cloud Storage Plus,5167.62,South,2024-11-13
+469,290,Ramirez-Stephenson,Support Plus,1843.0,North,2025-01-11
+470,8,Mendez PLC,API Gateway,7770.63,South,2026-01-11
+471,319,Holland Group,DataPipe Connector,2146.5,West,2025-01-14
+472,269,Andrade-Mendoza,Managed Backups,5109.94,East,2025-10-03
+473,32,Ramirez and Sons,SecureAuth Pro,733.95,South,2026-05-12
+474,150,Gonzalez-Wilkerson,Cloud Storage Plus,6654.23,North,2025-03-09
+475,449,"Wright, Mcknight and Stephens",Insight Dashboards,6274.1,North,2024-09-14
+476,7,Mayo Ltd,DataPipe Connector,1665.96,West,2026-05-08
+477,375,Castillo-Harrington,API Gateway,2561.24,North,2025-07-15
+478,53,Durham-Shaw,Insight Dashboards,6350.18,North,2026-06-08
+479,180,Nelson-Johnson,SecureAuth Pro,3187.56,West,2025-01-27
+480,288,"Robinson, Huang and Osborne",Support Plus,18151.09,West,2024-12-06
+481,354,Stokes Group,API Gateway,6556.61,South,2026-01-16
+482,259,"Howard, Silva and Hall",API Gateway,3447.35,East,2025-07-24
+483,177,Garcia Ltd,DataPipe Connector,1978.28,West,2025-08-22
+484,217,Adams Ltd,Analytics Suite,2567.31,South,2026-06-14
+485,8,Gallagher and Sons,Insight Dashboards,1919.44,South,2025-08-31
+486,93,"Bradford, Salinas and Kelly",Insight Dashboards,820.74,East,2026-02-10
+487,232,Thompson PLC,Cloud Storage Plus,7266.63,West,2025-10-30
+488,269,Drake-Wolfe,Support Plus,3468.24,South,2026-05-01
+489,78,"Johnson, Haynes and Meza",Insight Dashboards,2442.61,North,2024-07-30
+490,41,"Thomas, Vaughan and Copeland",API Gateway,7588.67,East,2026-04-30
+491,175,Weaver-Thompson,Analytics Suite,9431.01,West,2026-03-18
+492,107,Davis and Sons,API Gateway,596.91,South,2025-08-27
+493,432,"Robinson, Fox and Smith",Cloud Storage Plus,481.57,South,2025-06-12
+494,87,"Harris, Anderson and Love",API Gateway,1725.76,North,2026-02-18
+495,354,Brown-Hernandez,Insight Dashboards,2533.51,North,2025-01-04
+496,87,"Stark, Schroeder and Mathis",SecureAuth Pro,2191.13,West,2024-08-04
+497,153,Yu-Brooks,DataPipe Connector,3635.95,South,2024-09-20
+498,276,"Foster, Garcia and Turner",Analytics Suite,2437.5,East,2025-08-25
+499,106,Daugherty Ltd,Support Plus,1245.7,North,2025-04-23
+500,293,Conner-Yu,SecureAuth Pro,7703.52,North,2024-08-17
+501,272,"Stewart, Mann and Hoffman",DataPipe Connector,886.59,South,2026-06-26
+502,445,"Buchanan, Walker and Chapman",SecureAuth Pro,1026.72,North,2025-10-28
+503,32,Gray Ltd,Insight Dashboards,313.27,South,2025-01-26
+504,193,"Phillips, Thompson and Smith",Analytics Suite,1159.65,West,2024-08-05
+505,290,"Fry, Myers and Gamble",Cloud Storage Plus,2293.52,North,2024-09-12
+506,449,"Johnson, Guzman and Mccall",Cloud Storage Plus,3135.26,South,2025-08-30
+507,180,"Walker, Cunningham and Zuniga",Insight Dashboards,4281.62,East,2026-06-09
+508,276,Rivera Inc,API Gateway,2786.2,East,2026-07-01
+509,208,Reed LLC,Analytics Suite,3949.23,East,2025-02-21
+510,273,Fields Inc,Managed Backups,3397.99,South,2026-02-14
+511,175,"Santiago, Daniel and Rogers",Managed Backups,948.96,South,2024-08-24
+512,272,Baker and Sons,Support Plus,3707.27,South,2025-09-03
+513,153,"Jones, Scott and Rodriguez",SecureAuth Pro,1662.38,East,2025-01-11
+514,109,Williams Group,API Gateway,10227.13,North,2026-02-21
+515,141,"Barnes, Jackson and Gutierrez",API Gateway,20208.32,South,2026-03-20
+516,364,Bell-Bennett,Insight Dashboards,15690.05,West,2025-05-22
+517,208,Kramer-Lane,SecureAuth Pro,31670.28,South,2024-10-05
+518,193,"Perez, Hayes and Lloyd",DataPipe Connector,1303.14,South,2024-10-31
+519,319,Phillips LLC,Support Plus,2558.26,West,2026-01-12
+520,364,Lynn-Jones,Analytics Suite,1379.08,East,2026-06-16
+521,153,Barron and Sons,DataPipe Connector,8049.91,North,2024-08-31
+522,269,"Jones, Mcmahon and Spence",Support Plus,2271.07,South,2024-08-14
+523,301,Wheeler-Austin,API Gateway,1710.68,West,2024-11-04
+524,497,Bush-Reynolds,Analytics Suite,6265.29,North,2024-11-18
+525,180,"Martin, Preston and Moore",Managed Backups,1844.78,North,2026-06-06
+526,39,Rivera and Sons,DataPipe Connector,3657.64,East,2024-10-12
+527,441,Terry-Bowen,SecureAuth Pro,1215.59,West,2025-09-30
+528,460,"Fernandez, Guerrero and Evans",Cloud Storage Plus,2498.51,South,2026-04-18
+529,269,Williams PLC,Support Plus,4398.79,North,2025-05-22
+530,153,"Larsen, Hernandez and Ward",Support Plus,776.91,North,2024-07-20
+531,109,Miller-Colon,Cloud Storage Plus,741.93,North,2024-07-21
+532,57,"Greene, Gonzalez and Johnson",Managed Backups,895.91,South,2025-07-13
+533,272,Little Inc,SecureAuth Pro,2130.21,South,2026-01-26
+534,39,Anthony-Parker,Managed Backups,6441.67,East,2024-07-20
+535,217,Ruiz-Jacobson,SecureAuth Pro,726.07,North,2025-04-19
+536,455,Davis-Stephens,DataPipe Connector,2945.11,South,2024-11-04
+537,401,Watson Group,Cloud Storage Plus,3986.89,North,2025-05-26
+538,161,Lopez-Williams,Analytics Suite,1132.85,South,2024-10-23
+539,106,Marshall-Perez,Analytics Suite,523.03,East,2026-06-12
+540,375,Elliott-Hernandez,SecureAuth Pro,2169.85,South,2026-03-30
+541,137,"Contreras, Miller and Cooper",Support Plus,6368.45,East,2024-08-10
+542,44,"Gutierrez, Avila and Perez",Managed Backups,1727.97,North,2025-06-26
+543,208,Randall PLC,API Gateway,1977.02,West,2024-08-07
+544,41,Sheppard-Mcdaniel,Cloud Storage Plus,3425.51,North,2024-10-31
+545,217,Armstrong-Young,Managed Backups,2724.34,East,2024-07-26
+546,288,Miller-Orr,SecureAuth Pro,1129.5,West,2024-10-19
+547,141,"Johnson, Duncan and Black",DataPipe Connector,3267.66,East,2025-03-02
+548,167,"Byrd, Oliver and Martinez",Analytics Suite,2389.05,South,2024-12-23
+549,233,Thompson-Joyce,Insight Dashboards,4615.68,East,2026-05-11
+550,273,Stokes and Sons,Managed Backups,4998.78,North,2025-08-12
+551,445,Henderson Ltd,Support Plus,6043.56,North,2025-08-07
+552,437,Harris-Carson,API Gateway,4826.64,West,2024-10-15
+553,477,Flowers LLC,Insight Dashboards,6845.3,East,2026-05-23
+554,272,Bartlett-Sloan,API Gateway,3282.84,North,2024-12-05
+555,273,Miller PLC,Managed Backups,9133.03,South,2026-06-18
+556,82,Arnold-Gates,Insight Dashboards,3639.07,East,2024-11-17
+557,455,"Ellis, Marks and Buchanan",DataPipe Connector,4886.08,East,2026-04-22
+558,479,"Matthews, Harrington and Rodriguez",Insight Dashboards,558.66,South,2025-12-10
+559,460,Hernandez PLC,SecureAuth Pro,2700.19,South,2025-03-12
+560,233,"Chang, Ayers and Buckley",API Gateway,1752.82,South,2025-01-29
+561,87,"Chan, Floyd and Dillon",DataPipe Connector,4977.45,North,2025-02-06
+562,82,Humphrey-Baker,Analytics Suite,2336.83,East,2025-01-31
+563,32,"Washington, Lynch and Johnson",Cloud Storage Plus,3558.81,East,2025-03-28
+564,150,Powell-Montgomery,Insight Dashboards,4029.76,East,2025-12-26
+565,86,"Steele, Williams and Preston",Insight Dashboards,3803.56,South,2024-08-31
+566,466,Vaughn-Williams,Cloud Storage Plus,1535.3,South,2024-10-20
+567,106,Mccall-Prince,Insight Dashboards,3504.85,South,2025-10-15
+568,401,Morgan LLC,Analytics Suite,1314.31,South,2025-08-07
+569,381,Ramirez-Vasquez,Managed Backups,853.08,South,2026-04-22
+570,288,"Cohen, Compton and Perez",Insight Dashboards,6104.46,East,2025-04-19
+571,497,Mccann-Ramos,Cloud Storage Plus,19867.16,West,2024-09-01
+572,441,Adams-Butler,Cloud Storage Plus,3388.72,West,2024-08-03
+573,442,"Davis, Alexander and Mcintyre",DataPipe Connector,1194.19,South,2025-03-30
+574,272,Figueroa-Malone,API Gateway,1553.0,West,2026-01-13
+575,276,Nicholson-Robertson,Support Plus,2913.38,West,2026-03-26
+576,87,Jones Ltd,Cloud Storage Plus,6812.0,West,2025-07-28
+577,497,"Powell, Deleon and Warren",Support Plus,1271.35,West,2025-09-13
+578,109,"Johnson, Lee and Whitaker",Support Plus,3655.48,West,2025-11-12
+579,385,Wright Group,Managed Backups,1164.18,East,2024-08-08
+580,53,Hull Ltd,Support Plus,3294.48,North,2024-09-09
+581,78,Hill Group,Support Plus,4001.32,South,2024-12-28
+582,81,"Sanders, Leblanc and Maldonado",Managed Backups,1712.62,East,2024-11-14
+583,167,Watson PLC,SecureAuth Pro,2896.33,North,2026-04-18
+584,497,Thompson-Harrell,Insight Dashboards,10943.5,West,2025-04-12
+585,259,"Arnold, Cooper and Monroe",Insight Dashboards,4266.86,East,2025-12-21
+586,225,Curry-Barker,Analytics Suite,4405.79,East,2026-03-11
+587,259,Johnson-Williams,Managed Backups,2239.86,West,2024-10-17
+588,137,"Chan, Lewis and Walker",Support Plus,1907.1,South,2024-09-09
+589,375,Byrd LLC,SecureAuth Pro,1249.99,East,2025-07-16
+590,57,"Ortiz, Smith and Deleon",SecureAuth Pro,2862.63,West,2026-03-02
+591,432,"Smith, Buck and Holland",Managed Backups,4391.94,East,2025-05-11
+592,455,"Owen, Walker and Franklin",DataPipe Connector,1315.62,East,2026-07-12
+593,26,Marquez-Fletcher,Analytics Suite,2128.05,West,2025-07-09
+594,57,Coleman-Bennett,SecureAuth Pro,4430.79,East,2025-03-13
+595,63,Stevens-Robinson,DataPipe Connector,2792.64,West,2024-11-02
+596,53,Byrd-Holloway,Insight Dashboards,5805.77,North,2024-09-03
+597,442,Silva-Smith,Support Plus,13214.32,West,2026-07-08
+598,225,"Levy, Franco and Hoffman",Insight Dashboards,3604.06,South,2025-07-23
+599,191,"Lynch, Evans and Rodriguez",Analytics Suite,14288.67,West,2024-12-19
+600,225,Rogers LLC,Analytics Suite,4079.95,East,2024-09-15
+601,208,"Nguyen, Hill and Douglas",Insight Dashboards,2893.03,South,2026-05-02
+602,7,"Evans, Hernandez and Cannon",Cloud Storage Plus,3920.94,South,2025-10-29
+603,191,Trujillo PLC,DataPipe Connector,4597.33,West,2026-01-21
+604,273,Guerrero-Becker,Cloud Storage Plus,935.77,South,2026-06-16
+605,364,"Johnson, Jimenez and Phillips",Managed Backups,7475.66,South,2025-02-27
+606,161,Sullivan-Doyle,API Gateway,8151.38,North,2026-01-29
+607,39,"Erickson, Armstrong and Lee",SecureAuth Pro,8087.75,West,2026-03-23
+608,175,"Reeves, Parks and Little",Managed Backups,2324.74,West,2025-01-20
+609,7,Knox-Powers,Insight Dashboards,2832.76,West,2025-04-30
+610,32,"Evans, Jackson and Sandoval",Cloud Storage Plus,2217.62,East,2025-01-23
+611,193,"White, Davis and Anderson",API Gateway,11816.95,East,2024-09-20
+612,337,Hardy-Hansen,Support Plus,1913.87,South,2024-09-17
+613,477,Arroyo LLC,API Gateway,7921.82,South,2026-01-01
+614,432,"Davis, Kelly and Garner",API Gateway,2163.07,South,2024-08-17
+615,15,Fisher-Eaton,Cloud Storage Plus,4996.72,North,2026-06-15
+616,63,Green-Carter,SecureAuth Pro,6710.7,West,2026-03-19
+617,141,Ruiz Ltd,Cloud Storage Plus,43487.92,South,2024-12-17
+618,437,"Carpenter, Oliver and Kennedy",Insight Dashboards,1347.69,West,2026-05-03
+619,187,Mason Ltd,SecureAuth Pro,8038.51,North,2025-08-22
+620,272,Moreno-Gutierrez,Analytics Suite,1983.28,East,2025-06-17
+621,44,Taylor and Sons,Support Plus,8629.33,South,2025-04-24
+622,81,Ortiz-Hudson,SecureAuth Pro,3753.06,West,2025-03-03
+623,191,Thomas-Huffman,Cloud Storage Plus,769.28,North,2025-04-23
+624,432,Maxwell Group,Analytics Suite,539.57,West,2025-11-05
+625,319,Welch-Thompson,Insight Dashboards,558.42,South,2026-06-11
+626,445,"Brown, Hayes and Clark",Managed Backups,3882.46,West,2025-03-04
+627,319,Johnston and Sons,Support Plus,8643.84,North,2026-07-16
+628,272,Glover-Chan,Insight Dashboards,17604.37,West,2025-07-17
+629,57,Mendez Ltd,Support Plus,4436.24,East,2025-08-05
+630,319,Powell-Sanford,DataPipe Connector,4055.9,East,2026-06-09
+631,401,Smith-Ferguson,DataPipe Connector,4228.98,South,2026-04-24
+632,233,"Watson, Smith and Morris",Support Plus,1187.15,West,2024-09-29
+633,354,"Lee, Rhodes and Sims",Cloud Storage Plus,1965.88,South,2026-06-06
+634,497,Perez LLC,SecureAuth Pro,14524.93,South,2025-04-06
+635,32,Anderson-Reyes,DataPipe Connector,504.62,South,2025-03-24
+636,44,"Torres, Brown and Williams",Cloud Storage Plus,504.21,North,2024-11-21
+637,44,Bryant-Meyer,DataPipe Connector,2909.1,West,2025-12-06
+638,354,"Morgan, Barron and Cowan",API Gateway,544.35,North,2024-08-24
+639,137,Ferrell-Henry,API Gateway,25151.42,North,2024-11-19
+640,110,Martin Group,API Gateway,1397.41,South,2025-05-20
+641,93,Perez Ltd,Cloud Storage Plus,723.57,West,2026-06-08
+642,63,Clark Inc,Insight Dashboards,2914.63,West,2026-01-17
+643,87,"Wagner, Martinez and Dawson",DataPipe Connector,14732.54,South,2025-03-19
+644,177,Brooks Ltd,SecureAuth Pro,4929.41,North,2025-05-24
+645,63,Wise-Dean,Insight Dashboards,5345.47,East,2024-10-31
+646,86,"Vang, Stanley and Valdez",Cloud Storage Plus,2175.45,East,2026-01-04
+647,161,Williams Inc,Insight Dashboards,3053.81,North,2024-10-16
+648,32,Wallace-Martinez,Analytics Suite,2826.26,East,2024-09-01
+649,437,Wells-Hernandez,Analytics Suite,1552.72,North,2025-08-11
+650,401,"Jennings, Smith and Fisher",API Gateway,2895.77,West,2025-11-21
+651,175,Bates LLC,Cloud Storage Plus,602.28,East,2025-08-20
+652,153,"Obrien, Taylor and Rivas",Managed Backups,1616.23,South,2025-05-23
+653,385,Hunt PLC,SecureAuth Pro,511.15,South,2026-05-25
+654,293,Campbell Inc,SecureAuth Pro,11462.8,West,2025-06-18
+655,153,Gonzalez-Gonzalez,API Gateway,8306.66,South,2025-10-16
+656,437,Decker-Dudley,Managed Backups,1951.93,South,2025-03-30
+657,109,Warner-Phillips,SecureAuth Pro,5284.23,South,2025-09-20
+658,442,Kelley and Sons,Support Plus,100.0,East,2024-11-21
+659,180,"Fitzpatrick, Rivera and Smith",API Gateway,694.81,West,2025-11-09
+660,107,"Davis, Rodriguez and Andrews",Analytics Suite,10511.5,West,2024-11-21
+661,381,Hernandez-Davis,Managed Backups,2398.08,West,2026-06-15
+662,432,"Jones, Cummings and Conway",Support Plus,17180.88,South,2026-04-10
+663,87,"Hall, Hinton and Phillips",API Gateway,5210.57,East,2025-12-08
+664,15,Williams-Li,Support Plus,1019.44,West,2024-12-12
+665,441,Phelps LLC,Analytics Suite,1376.63,North,2025-07-05
+666,26,"Edwards, Rodgers and Davis",Insight Dashboards,1574.01,West,2025-01-22
+667,161,Smith and Sons,Cloud Storage Plus,12541.59,East,2024-10-30
+668,290,"Holland, Murphy and Kline",Analytics Suite,4572.93,North,2024-08-28
+669,290,"Adams, Quinn and Watson",API Gateway,2047.63,South,2026-06-08
+670,161,White-Morales,SecureAuth Pro,7053.69,East,2024-12-22
+671,161,Nelson-Cruz,DataPipe Connector,1797.54,East,2025-03-17
+672,381,Marsh-Banks,Insight Dashboards,2111.42,North,2024-08-22
+673,460,Wilson Ltd,Cloud Storage Plus,949.57,West,2025-03-09
+674,225,"Brown, Dunlap and Moore",Support Plus,9126.73,East,2025-01-20
+675,217,Pruitt-Webb,Cloud Storage Plus,2755.72,North,2026-01-17
+676,455,"Gregory, White and James",SecureAuth Pro,1559.85,South,2026-02-18
+677,375,Carr-Huffman,SecureAuth Pro,3278.75,West,2025-09-22
+678,8,"Mcpherson, Anderson and Knapp",Insight Dashboards,1857.74,South,2024-09-27
+679,269,Clay Group,Support Plus,4545.39,West,2025-08-02
+680,110,Brown Ltd,Insight Dashboards,2523.82,South,2025-09-09
+681,106,Smith-Oneill,API Gateway,1184.02,East,2026-06-01
+682,497,"Saunders, Ray and Cunningham",Insight Dashboards,2722.49,South,2026-02-05
+683,109,"Marks, Stone and Watts",DataPipe Connector,8035.64,North,2026-02-12
+684,401,"Davis, Stanley and Wright",Insight Dashboards,942.1,East,2026-03-12
+685,259,Alvarado-Davidson,API Gateway,865.13,South,2026-06-14
+686,497,Combs PLC,Insight Dashboards,1856.01,North,2026-02-03
+687,106,"Brown, Schneider and Moore",Support Plus,10009.81,East,2025-02-23
+688,225,Christian-Booth,Support Plus,3500.67,East,2024-09-25
+689,273,Walton LLC,Cloud Storage Plus,19796.06,West,2025-04-23
+690,173,Rivera LLC,Support Plus,3382.43,East,2025-06-03
+691,208,Hunter PLC,DataPipe Connector,5334.55,North,2025-12-04
+692,259,"Gray, Montoya and Miller",Analytics Suite,11475.83,East,2025-03-04
+693,293,Solis-West,Managed Backups,1605.63,East,2025-05-08
+694,432,West-Wilson,Cloud Storage Plus,830.91,South,2025-09-07
+695,401,Mcgee-Smith,Insight Dashboards,6022.85,South,2025-05-20
+696,63,Gutierrez-Hawkins,SecureAuth Pro,844.19,South,2026-02-27
+697,301,Petersen PLC,Cloud Storage Plus,3182.15,North,2024-11-22
+698,137,"Walsh, Wu and Hart",Support Plus,485.54,South,2025-05-21
+699,232,"Powers, Clements and Cox",Support Plus,1467.02,West,2025-09-13
+700,191,Velasquez Group,Insight Dashboards,309.95,West,2026-02-12
+701,375,Castro-Harvey,SecureAuth Pro,432.75,West,2025-09-28
+702,86,Moran-Cox,Insight Dashboards,21261.05,West,2026-06-20
+703,385,Wilson-Malone,Insight Dashboards,8148.48,West,2024-12-17
+704,191,Smith LLC,SecureAuth Pro,1320.06,North,2026-07-02
+705,93,"Brandt, Carter and Boyd",API Gateway,966.45,South,2024-08-09
+706,288,"Rodriguez, Prince and Vasquez",Analytics Suite,897.25,East,2024-10-06
+707,466,"Newton, Ortiz and King",DataPipe Connector,1107.77,South,2026-05-02
+708,269,Lopez Group,API Gateway,9243.76,East,2026-01-29
+709,78,Bryant and Sons,API Gateway,813.95,South,2025-07-13
+710,109,"Morgan, Sherman and Williams",Cloud Storage Plus,1952.91,South,2025-08-05
+711,479,"Monroe, Chapman and Barton",Cloud Storage Plus,1392.9,West,2026-01-08
+712,8,Ellis-Lawrence,Support Plus,2770.03,East,2026-03-07
+713,477,"Taylor, Porter and Moreno",API Gateway,1795.22,South,2025-04-23
+714,106,Tran Group,DataPipe Connector,5966.83,East,2024-08-08
+715,381,"Webb, Romero and Morse",Cloud Storage Plus,1423.74,North,2026-04-30
+716,32,Holt and Sons,DataPipe Connector,601.48,North,2025-05-04
+717,32,"Ochoa, Garcia and Sandoval",Cloud Storage Plus,4028.2,East,2025-11-02
+718,161,"Andrade, Gordon and Cruz",DataPipe Connector,9617.27,South,2026-03-15
+719,208,"Moon, Farmer and Hill",API Gateway,4029.88,East,2026-02-20
+720,177,Waller-Chavez,Cloud Storage Plus,928.78,North,2024-10-30
+721,167,Taylor PLC,DataPipe Connector,30203.58,East,2025-01-24
+722,78,"Tanner, Hunt and Cameron",DataPipe Connector,302.14,West,2026-07-15
+723,81,"Valencia, Joseph and Walls",SecureAuth Pro,1706.32,East,2025-04-25
+724,175,"Robinson, Clark and Klein",Managed Backups,12502.83,North,2025-02-08
+725,82,"Reed, Chambers and Zavala",SecureAuth Pro,5732.99,West,2025-03-29
+726,32,"Hester, Thompson and Daniels",Cloud Storage Plus,13681.81,East,2024-12-26
+727,233,"Morris, Wilson and Bell",Support Plus,2929.15,South,2025-04-08
+728,150,Aguilar-Bender,Cloud Storage Plus,3396.1,West,2025-05-07
+729,449,"Butler, Adkins and Skinner",Cloud Storage Plus,9806.6,West,2026-07-06
+730,86,Rich-Henderson,SecureAuth Pro,2183.73,West,2026-04-23
+731,110,Mills Inc,Cloud Storage Plus,1965.74,East,2026-04-06
+732,354,Thomas-Santiago,Cloud Storage Plus,10225.54,South,2024-11-17
+733,193,Adams and Sons,Managed Backups,24606.34,East,2025-10-07
+734,449,Vega-Thomas,Insight Dashboards,2685.16,South,2025-05-31
+735,449,Vaughn LLC,Support Plus,4991.28,South,2025-11-05
+736,39,Molina Inc,Cloud Storage Plus,3844.81,West,2026-04-09
+737,232,Cervantes-Garcia,Cloud Storage Plus,1591.37,North,2026-02-13
+738,441,"Stevenson, Hancock and Newton",DataPipe Connector,5300.96,East,2025-03-02
+739,273,"Price, Dixon and Robles",Analytics Suite,5143.63,North,2025-10-25
+740,401,"Roberts, Beck and House",Support Plus,908.48,North,2025-06-29
+741,110,Butler-French,Support Plus,7237.37,West,2024-07-26
+742,82,"Edwards, Arnold and Smith",Support Plus,328.4,West,2025-03-07
+743,41,Harris-Melton,Managed Backups,2244.57,East,2025-02-16
+744,288,Greer-Pruitt,Insight Dashboards,2180.57,East,2024-10-26
+745,290,"Mckinney, Richardson and Chapman",API Gateway,474.77,North,2026-03-10
+746,78,"Morrison, Parsons and Brandt",Managed Backups,10033.54,East,2025-06-25
+747,180,Cole-Lucero,DataPipe Connector,12520.35,South,2026-05-23
+748,44,Lopez and Sons,Insight Dashboards,5560.59,North,2024-08-14
+749,466,"Palmer, Bennett and Patterson",Managed Backups,1714.13,East,2025-05-13
+750,259,"Baker, Martin and Singleton",Managed Backups,631.75,West,2026-06-27
+751,78,Rivera Ltd,DataPipe Connector,2126.78,East,2025-03-06
+752,273,Williams LLC,SecureAuth Pro,2893.61,East,2024-09-04
+753,53,"Williams, Randolph and Gilbert",DataPipe Connector,1967.09,East,2025-02-26
+754,354,"Turner, Tyler and Pierce",DataPipe Connector,1680.17,North,2024-12-09
+755,273,Bowers LLC,Insight Dashboards,7225.95,North,2024-11-20
+756,161,"Robinson, White and Jones",API Gateway,3800.99,North,2025-05-08
+757,385,"Moore, Daniels and Powell",API Gateway,4325.84,South,2025-09-15
+758,437,Walker-Lewis,SecureAuth Pro,2449.58,North,2025-02-07
+759,455,Rivera-Carter,DataPipe Connector,4690.76,West,2026-01-09
+760,385,"Moreno, Barajas and Colon",Analytics Suite,992.74,South,2024-10-28
+761,232,"Smith, Caldwell and Griffin",Managed Backups,2268.32,West,2026-02-15
+762,161,"Austin, Oliver and Haley",Managed Backups,477.07,East,2026-05-15
+763,177,"Blackwell, James and Hogan",Managed Backups,14313.11,South,2025-10-30
+764,233,Cruz PLC,Support Plus,1312.39,West,2025-11-10
+765,26,"Campbell, Pruitt and Short",DataPipe Connector,3576.05,South,2024-09-25
+766,137,Robertson-Hicks,Analytics Suite,5931.67,West,2025-01-02
+767,44,Williams-Villanueva,Managed Backups,8033.95,East,2025-09-17
+768,93,Flores Inc,DataPipe Connector,39224.67,North,2025-06-08
+769,477,Jackson PLC,Insight Dashboards,3803.34,West,2026-03-18
+770,259,"Smith, Jones and Santiago",API Gateway,7086.0,West,2026-03-16
+771,167,Hancock Group,SecureAuth Pro,23137.31,North,2025-05-12
+772,41,Harris Ltd,Support Plus,2593.49,East,2024-11-23
+773,381,"Rowe, Lucas and Case",Support Plus,4385.5,South,2025-01-07
+774,233,"Parks, Johnson and Love",Analytics Suite,9670.37,North,2025-07-08
+775,177,Miller Inc,Insight Dashboards,16887.03,West,2026-05-25
+776,497,Bauer PLC,DataPipe Connector,851.38,West,2026-03-17
+777,187,Andrews and Sons,Insight Dashboards,357.48,North,2025-06-12
+778,401,Russell-Hayes,API Gateway,251.63,West,2026-02-05
+779,449,Hamilton-Smith,Support Plus,5905.78,West,2026-04-28
+780,78,"Wilson, Smith and Cortez",SecureAuth Pro,8923.97,East,2025-05-13
+781,269,Avila PLC,Support Plus,3031.36,North,2024-11-10
+782,401,Haynes Inc,SecureAuth Pro,10437.75,North,2026-01-12
+783,57,Reilly-Rodriguez,Cloud Storage Plus,1884.7,South,2025-09-01
+784,87,"Turner, Miller and Hubbard",Managed Backups,665.36,East,2024-09-23
+785,191,James-Short,SecureAuth Pro,1543.95,East,2026-03-05
+786,293,Wells PLC,SecureAuth Pro,5660.35,West,2025-05-21
+787,175,Taylor Group,Cloud Storage Plus,6975.85,West,2026-06-26
+788,39,"Phillips, Walters and Evans",Managed Backups,527.04,West,2026-01-28
+789,110,"Wong, Bernard and Smith",Cloud Storage Plus,3649.85,North,2025-07-08
+790,455,"Thomas, Williams and Armstrong",Cloud Storage Plus,5789.95,South,2025-04-11
+791,217,Medina-Arroyo,Support Plus,4687.33,West,2025-10-20
+792,141,Clark-Figueroa,Managed Backups,940.69,South,2025-05-17
+793,293,"Cooper, Gutierrez and Brewer",Support Plus,1304.37,North,2025-11-07
+794,167,"Thomas, White and Jensen",Managed Backups,1110.11,West,2024-08-15
+795,41,Lee-White,Analytics Suite,5138.82,East,2026-04-13
+796,32,"Phelps, York and Randolph",Analytics Suite,12061.19,East,2025-07-22
+797,293,"Murray, Dunn and Roberts",SecureAuth Pro,3018.72,North,2025-06-10
+798,455,King and Sons,API Gateway,3592.72,West,2025-02-19
+799,385,"Carpenter, Lynn and Howard",SecureAuth Pro,1182.09,East,2025-01-22
+800,217,"Rios, Garcia and Harvey",Insight Dashboards,29074.95,East,2025-05-05
+801,259,Stewart Group,Support Plus,3138.83,South,2026-02-01
+802,401,Jensen-Torres,Analytics Suite,10280.89,South,2024-10-06
+803,442,"Hernandez, Knight and Aguirre",Insight Dashboards,1362.78,South,2026-06-13
+804,32,Jackson-Edwards,Support Plus,5580.08,East,2025-02-28
+805,86,Joseph Ltd,API Gateway,2747.24,North,2026-02-18
+806,466,Hill-Ward,Insight Dashboards,1465.62,South,2026-01-28
+807,53,"Quinn, Humphrey and Ford",DataPipe Connector,3307.61,West,2025-05-19
+808,217,Hampton-Tucker,Cloud Storage Plus,44114.03,West,2026-06-23
+809,269,Thompson PLC,SecureAuth Pro,139.56,North,2026-04-02
+810,2,Wilkinson and Sons,API Gateway,4921.27,North,2025-10-17
+811,87,"Gonzalez, Gross and Sims",DataPipe Connector,973.74,North,2024-12-14
+812,53,"Jones, Smith and Hunter",Managed Backups,6133.22,North,2026-05-24
+813,63,Hess PLC,Analytics Suite,2413.69,South,2025-06-06
+814,107,Hammond-Lewis,Cloud Storage Plus,671.12,East,2024-09-18
+815,87,Arnold PLC,API Gateway,2899.61,North,2025-09-05
+816,432,"Kennedy, Rowe and Diaz",Managed Backups,9593.8,West,2025-03-05
+817,381,Vance PLC,API Gateway,1103.46,South,2026-04-18
+818,466,"Vincent, Anderson and Mason",API Gateway,2448.07,West,2026-06-08
+819,107,Sanders PLC,Support Plus,7037.15,North,2024-07-19
+820,232,Bates PLC,SecureAuth Pro,1574.74,South,2025-03-17
+821,477,"Martin, Palmer and Griffin",Managed Backups,4684.3,East,2025-11-07
+822,466,Knight PLC,Cloud Storage Plus,3873.28,West,2026-06-03
+823,187,"Brennan, Thomas and Dennis",API Gateway,2255.82,East,2024-12-14
+824,82,Williams-Juarez,Support Plus,5622.33,South,2026-07-03
+825,232,Brown LLC,API Gateway,783.37,West,2024-07-28
+826,273,Williams and Sons,SecureAuth Pro,6651.84,South,2025-10-21
+827,191,"Velez, Ward and Harrison",Cloud Storage Plus,352.27,West,2024-11-08
+828,7,Keith-Williams,SecureAuth Pro,3163.14,West,2026-03-22
+829,449,"Nguyen, Padilla and Boyd",Insight Dashboards,2657.45,East,2024-09-14
+830,87,Davenport-Baker,SecureAuth Pro,13872.21,North,2026-04-21
+831,161,"Hudson, Bennett and Gray",Support Plus,4511.0,South,2026-06-22
+832,497,"Valdez, Houston and Black",DataPipe Connector,4699.89,North,2024-10-16
+833,381,Kaufman-Walker,Analytics Suite,1577.34,North,2025-03-21
+834,401,Gomez-Parrish,Support Plus,1516.54,West,2024-07-30
+835,153,Sparks-Eaton,Insight Dashboards,667.12,West,2025-11-13
+836,455,Shaw and Sons,Insight Dashboards,6501.39,North,2025-05-20
+837,449,Martin-Jones,DataPipe Connector,2859.09,North,2024-11-21
+838,44,"Campbell, Hernandez and Moore",Insight Dashboards,3242.25,West,2025-08-30
+839,385,"Love, Wilson and Hall",Analytics Suite,5404.06,South,2025-04-16
+840,401,Cortez-Olson,DataPipe Connector,1900.36,South,2025-08-01
+841,441,Mendoza-Garza,SecureAuth Pro,4804.75,East,2024-11-10
+842,290,"Whitaker, Johnson and Williams",Support Plus,5583.21,South,2025-05-19
+843,445,"Vargas, Taylor and Hunt",SecureAuth Pro,3989.04,South,2026-04-22
+844,375,"Thomas, Jackson and Nielsen",Support Plus,806.21,East,2026-04-07
+845,288,"Mullen, Greene and Elliott",Insight Dashboards,1067.51,East,2026-07-01
+846,26,Johns Ltd,Cloud Storage Plus,4306.07,East,2025-02-19
+847,173,"Nicholson, Valentine and Robinson",Support Plus,2183.71,East,2026-03-18
+848,193,"Haney, Dillon and Jackson",SecureAuth Pro,22248.72,North,2024-12-26
+849,81,Burke-Norton,Cloud Storage Plus,2449.22,North,2026-03-28
+850,161,Hanson PLC,API Gateway,3026.15,South,2026-03-21
+851,455,Jackson-Jennings,Cloud Storage Plus,11410.9,South,2025-02-16
+852,86,Carlson-Jones,DataPipe Connector,4355.69,West,2026-02-28
+853,57,Cruz-Rodriguez,Insight Dashboards,2797.98,East,2026-01-25
+854,180,Mills PLC,SecureAuth Pro,5603.17,West,2024-10-13
+855,364,"Barnes, Hernandez and Davis",Managed Backups,5279.6,West,2025-05-06
+856,290,Valenzuela-Greene,Analytics Suite,14795.13,West,2024-08-20
+857,385,"Gordon, Wilson and Olson",Analytics Suite,1054.06,West,2026-02-01
+858,107,Winters PLC,Analytics Suite,11031.14,East,2024-10-01
+859,232,Prince Ltd,API Gateway,887.12,East,2024-08-01
+860,354,"Reynolds, Fisher and Golden",Support Plus,5428.1,South,2024-08-01
+861,401,"Moreno, Perez and Lang",API Gateway,17501.72,West,2024-10-24
+862,87,Bell-Ballard,Insight Dashboards,637.92,South,2025-06-15
+863,273,"Johnston, Coleman and Scott",SecureAuth Pro,627.36,North,2025-02-01
+864,381,Kent Inc,Cloud Storage Plus,3674.51,North,2025-09-11
+865,288,George-Stephens,Cloud Storage Plus,6578.92,North,2025-02-15
+866,437,Lopez-Fletcher,API Gateway,2426.77,South,2026-07-14
+867,497,Lane Inc,DataPipe Connector,8647.67,East,2024-10-15
+868,93,"Smith, Pena and Watts",Managed Backups,1059.74,South,2024-12-10
+869,290,Ortiz-Rodriguez,Support Plus,734.67,North,2026-01-03
+870,57,Pearson-King,Cloud Storage Plus,1037.13,North,2025-05-24
+871,432,"Henderson, Diaz and Hill",Cloud Storage Plus,2570.55,East,2025-12-12
+872,477,"Sanders, Harris and Arnold",Managed Backups,4953.77,East,2024-12-24
+873,449,"Olson, Wood and Peters",Managed Backups,4437.41,South,2025-04-25
+874,437,Hinton-Lane,SecureAuth Pro,1481.79,North,2024-07-21
+875,109,"Sanders, Taylor and Shields",API Gateway,5500.71,North,2026-06-16
+876,293,Adkins Group,Insight Dashboards,4002.73,North,2026-03-18
+877,293,"Avery, Garcia and Romero",Insight Dashboards,3115.95,East,2025-09-10
+878,375,Owen-Mendez,Analytics Suite,2655.43,East,2026-02-24
+879,2,"Mann, Martin and Oconnell",Cloud Storage Plus,6980.46,East,2025-03-06
+880,273,Brock and Sons,Managed Backups,2844.72,West,2025-04-12
+881,437,Frost-Graham,Support Plus,1434.81,West,2024-10-06
+882,364,Baker LLC,Managed Backups,326.1,South,2026-04-19
+883,401,Lynch Ltd,Insight Dashboards,8423.43,North,2026-06-03
+884,233,Arias-Morales,Cloud Storage Plus,25443.13,North,2024-12-11
+885,39,"Meyer, Dawson and Harper",DataPipe Connector,747.07,West,2024-12-06
+886,497,Bowman Group,SecureAuth Pro,2994.74,North,2024-09-13
+887,401,Harris Ltd,Cloud Storage Plus,1833.35,East,2024-07-27
+888,273,"Mitchell, Johnson and Greene",Managed Backups,2498.88,South,2026-06-26
+889,301,"Hale, Gilbert and Craig",Insight Dashboards,1053.91,North,2025-08-29
+890,63,Allen-Smith,SecureAuth Pro,1532.9,East,2025-10-31
+891,319,Miller LLC,Cloud Storage Plus,443.16,East,2025-09-17
+892,455,Gomez-Foster,Managed Backups,983.96,North,2025-11-19
+893,364,"Gonzalez, Smith and Padilla",Cloud Storage Plus,1667.98,West,2024-12-30
+894,180,Dunn Ltd,SecureAuth Pro,3730.02,East,2026-04-07
+895,460,"Herman, Bailey and Richmond",DataPipe Connector,3682.42,South,2024-10-06
+896,432,Perez-Mccarty,Analytics Suite,8486.03,North,2025-05-12
+897,2,Spears-Andrews,Analytics Suite,5415.26,West,2026-01-29
+898,301,Thompson-Hunter,API Gateway,1773.74,South,2024-08-22
+899,109,"Jones, Phillips and Arroyo",Cloud Storage Plus,4017.23,East,2026-06-03
+900,385,"Frye, Walter and Li",DataPipe Connector,23442.22,East,2025-10-06
+901,269,"Wright, Ramos and Bennett",API Gateway,4867.1,South,2024-09-09
+902,93,Carrillo-Todd,Analytics Suite,2509.39,West,2026-07-03
+903,449,Maldonado-Mosley,Managed Backups,844.89,North,2024-08-05
+904,497,Olson LLC,Analytics Suite,12144.19,West,2026-05-01
+905,288,Reyes and Sons,Managed Backups,4706.54,South,2025-06-29
+906,173,"Haynes, Mcbride and Gutierrez",Analytics Suite,2263.5,East,2026-07-10
+907,63,Black-Smith,Insight Dashboards,8648.52,South,2026-01-04
+908,26,Wright-Davis,Insight Dashboards,1211.21,West,2025-07-13
+909,337,"Goodman, Peterson and Spencer",Cloud Storage Plus,1602.31,East,2024-10-04
+910,150,Woods LLC,SecureAuth Pro,3767.95,North,2024-12-31
+911,191,Shannon LLC,DataPipe Connector,5406.76,East,2026-03-11
+912,497,Valentine Ltd,Insight Dashboards,577.31,West,2024-08-09
+913,39,Porter and Sons,API Gateway,670.88,West,2024-08-29
+914,477,Moss LLC,Support Plus,8070.41,West,2026-03-17
+915,39,Perez and Sons,Insight Dashboards,1111.89,West,2025-12-02
+916,150,"Kelly, Maxwell and Wilson",API Gateway,3233.49,North,2025-06-13
+917,233,Lowe Ltd,Cloud Storage Plus,7264.33,North,2025-08-16
+918,272,Austin-Duran,Insight Dashboards,716.35,South,2026-06-25
+919,39,"Rubio, Charles and Watson",API Gateway,1232.37,South,2025-08-05
+920,432,Vasquez-Galloway,Cloud Storage Plus,7111.83,North,2024-10-17
+921,44,"Melton, Henry and Joyce",SecureAuth Pro,439.85,North,2024-08-08
+922,385,"Ramirez, Walker and Ray",Cloud Storage Plus,10811.34,North,2025-09-14
+923,301,Fox Group,Managed Backups,5949.99,North,2025-09-21
+924,7,Ayers-Johnson,Support Plus,4195.29,West,2024-11-13
+925,78,Long-Parks,API Gateway,2677.5,North,2024-10-22
+926,81,Bryant Inc,Cloud Storage Plus,2651.1,North,2026-01-03
+927,87,"Holmes, Stewart and Smith",Insight Dashboards,3551.42,East,2026-01-02
+928,141,"Clark, Carpenter and Nguyen",DataPipe Connector,1822.37,South,2025-04-20
+929,288,"Hensley, Lopez and Baker",Insight Dashboards,1681.26,South,2024-09-20
+930,225,Ruiz-Austin,API Gateway,1242.7,North,2025-08-02
+931,41,White-Coleman,DataPipe Connector,3257.14,North,2026-02-21
+932,153,Haynes-Watson,Cloud Storage Plus,2524.56,East,2025-12-26
+933,441,Ramirez-White,API Gateway,1078.7,East,2024-08-10
+934,81,Krause Ltd,Support Plus,4199.16,North,2026-02-03
+935,173,Olsen Ltd,DataPipe Connector,2732.0,West,2024-10-03
+936,301,Brock-Peters,DataPipe Connector,3941.67,West,2025-08-14
+937,82,Gonzalez-Marsh,SecureAuth Pro,2312.13,East,2026-06-19
+938,32,"Hernandez, Shaffer and Thompson",Analytics Suite,2259.05,South,2025-07-16
+939,137,Taylor-Barry,API Gateway,1591.29,South,2025-10-24
+940,273,"Holmes, Le and Floyd",DataPipe Connector,1122.07,East,2026-03-28
+941,110,King-Garrison,Managed Backups,2646.01,North,2025-07-03
+942,301,Ross Ltd,API Gateway,1364.3,East,2025-01-20
+943,225,Brown LLC,SecureAuth Pro,3810.32,East,2025-01-17
+944,87,Combs-Davis,Support Plus,924.69,South,2025-10-06
+945,44,"Cook, Ward and Castro",SecureAuth Pro,18230.31,West,2024-09-08
+946,293,Cooper-Jenkins,Support Plus,10043.53,West,2025-02-13
+947,445,Dillon-Mccarty,Support Plus,439.07,West,2025-01-27
+948,26,Ray Ltd,DataPipe Connector,1535.45,South,2024-11-29
+949,337,"Ryan, Krause and Mitchell",DataPipe Connector,10263.78,East,2025-11-21
+950,293,Nunez-Freeman,Insight Dashboards,2424.82,North,2026-02-09
+951,32,"Griffin, Miller and Austin",Support Plus,2573.9,East,2024-11-29
+952,293,Welch-Thomas,Support Plus,2349.38,East,2025-05-27
+953,288,Davidson LLC,Cloud Storage Plus,2601.34,East,2026-05-03
+954,57,Welch-Duncan,Insight Dashboards,9960.2,South,2024-09-28
+955,208,Miller LLC,DataPipe Connector,1372.16,South,2025-09-13
+956,7,Edwards Ltd,Support Plus,2258.17,South,2024-12-03
+957,442,Page-Jacobs,DataPipe Connector,6712.26,West,2025-12-17
+958,259,Nelson-Wallace,DataPipe Connector,6055.56,West,2026-04-23
+959,401,Adkins-Meyer,Support Plus,13824.48,North,2025-12-17
+960,233,Gutierrez-White,Analytics Suite,1792.24,West,2026-03-10
+961,354,Martinez and Sons,Insight Dashboards,1857.38,East,2024-08-16
+962,93,"King, Manning and Brady",SecureAuth Pro,4208.97,East,2026-06-17
+963,337,Jackson Inc,Managed Backups,5337.05,South,2024-11-04
+964,432,Brown Group,Insight Dashboards,2057.12,North,2025-08-17
+965,26,"Brown, Wise and Warren",Support Plus,526.48,North,2026-01-19
+966,225,Garcia PLC,Cloud Storage Plus,9036.68,West,2025-11-23
+967,269,Miller Group,Managed Backups,615.94,West,2026-01-25
+968,375,Perez-Rojas,Support Plus,1538.19,North,2025-01-16
+969,87,Sims-Anderson,DataPipe Connector,413.55,East,2025-12-20
+970,109,Johnson Ltd,Insight Dashboards,1996.96,South,2025-03-20
+971,153,Dalton-Nguyen,Analytics Suite,3021.39,South,2025-10-10
+972,180,Mcdonald-Pitts,API Gateway,1753.33,West,2024-11-07
+973,217,Dunn-Taylor,Support Plus,2537.5,East,2026-04-17
+974,337,"Ryan, Garza and Bryant",SecureAuth Pro,9815.98,West,2025-09-18
+975,141,"Fields, Elliott and Mills",Cloud Storage Plus,6235.57,West,2024-09-13
+976,208,"Ferguson, Stout and Olson",Insight Dashboards,4257.09,North,2026-02-08
+977,455,Ballard Group,Managed Backups,10136.77,North,2025-12-09
+978,161,Diaz-Green,Analytics Suite,1730.88,West,2025-11-03
+979,354,Smith-Mills,DataPipe Connector,5218.2,West,2025-08-02
+980,93,Cooper Group,API Gateway,1034.7,West,2024-07-23
+981,180,"Smith, Weeks and Arroyo",Support Plus,2898.47,South,2025-01-04
+982,110,Evans-Cannon,Analytics Suite,2780.76,North,2026-02-04
+983,110,Harper-Robles,Cloud Storage Plus,1584.15,North,2025-06-14
+984,137,"Brooks, Jenkins and Castro",DataPipe Connector,4270.5,North,2025-07-18
+985,39,Wright-Espinoza,Cloud Storage Plus,12586.48,West,2025-04-23
+986,2,"Price, Gray and Baker",Analytics Suite,5363.1,West,2024-11-14
+987,8,Garrett-Black,Managed Backups,2247.52,North,2026-04-17
+988,44,"Aguirre, Cohen and Mitchell",DataPipe Connector,10575.27,North,2026-01-04
+989,466,"Patel, Adams and Lopez",Cloud Storage Plus,1504.15,East,2025-05-20
+990,161,White LLC,Managed Backups,1319.39,West,2024-10-18
+991,269,Walsh PLC,SecureAuth Pro,1303.22,North,2025-07-19
+992,167,Nelson-Dean,Support Plus,2331.98,South,2025-06-16
+993,167,Flores and Sons,Managed Backups,4481.21,East,2026-05-12
+994,497,Booker Inc,SecureAuth Pro,7459.06,East,2026-04-06
+995,259,Compton LLC,Support Plus,4902.69,North,2024-10-07
+996,432,Martinez-Gonzales,Managed Backups,1447.19,South,2024-11-27
+997,175,Hall and Sons,Analytics Suite,3040.76,North,2026-07-06
+998,57,Snyder LLC,Analytics Suite,853.03,South,2025-11-12
+999,301,Collins-Lloyd,DataPipe Connector,2195.07,North,2026-02-14
+1000,272,Ford-Moody,SecureAuth Pro,580.64,East,2025-04-21
